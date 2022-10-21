@@ -5,7 +5,7 @@ The data are aploaded to our YandexDisc folder:
 ... ANR-Lab General\PROJECTS\WoS Russian Science\WoS Russia\RawData\WoS data Russia
 ```
 It contains a set of the folders for each year, where the files with full WoS descriptions of the publications (up to 500 in each file) are stored. 
-WoS data fields description is provided [here](https://images.webofknowledge.com/images/help/WOS/hs_wos_fieldtags.html)
+WoS data fields description is provided [here](https://images.webofknowledge.com/images/help/WOS/hs_wos_fieldtags.html).
 
 ## Combined dataset 
 To form a combined dataset, the following code in R can be used: 
@@ -21,4 +21,4 @@ for (i in 1:length(files)){
 ```
 
 ## Networks construction 
-The information on how to install and work with **WoS2Pajek** is availabe [here].(https://docs.google.com/document/d/1ELk9X03MGDjoqClULSO2FyCwxhY8guE7rF4zHWskE0Y/edit?usp=sharing)
+The information on how to install and work with **WoS2Pajek** is availabe [here](https://docs.google.com/document/d/1ELk9X03MGDjoqClULSO2FyCwxhY8guE7rF4zHWskE0Y/edit?usp=sharing).
