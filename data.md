@@ -1,3 +1,6 @@
+[[Full data|fulldata]] 
+[[Subsets|subsets]]
+
 # Data 
 The data from WoS were collected by [Dalibor Fiala](https://scholar.google.com/citations?user=qFA7Fw4AAAAJ&hl=en).      
 The data are aploaded to our YandexDisc folder: 
