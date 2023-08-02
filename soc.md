@@ -1,4 +1,4 @@
-# Data preprocessing 
+# Sociology data preprocessing 
 ## For Pajek 
 We used the program WoS2Pajek. The description of how to use it is available [here](https://docs.google.com/document/d/1ELk9X03MGDjoqClULSO2FyCwxhY8guE7rF4zHWskE0Y/edit?usp=sharing). However, this time it didn't work well, and I had to check again all the settings, and didn't find the problem. The problem was solved when I opened Compiled Python File (black) instead of Python file (no console) (white). The trace of the data processing was shown in console file. I used the files with "WOS" extension (manually changed and saved file's name using "").   
 
