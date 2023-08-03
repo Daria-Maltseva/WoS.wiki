@@ -40,3 +40,71 @@ number of duplicates =  125
 clean WoS data  : clean.WoS
 works + titles  : titles.csv
 ```
+
+The number of authors in **hits**:
+```
+Info: Rows=366764, Cols=164923
+Make constant partition with the 2nd number (164923) (value = 1)
+Open DC.clu - 1st partition
+Constant partition - 2nd partition
+Fuse partitions
+Extract subnetwork according to partition
+2-mode partition
+Network - 2-mode networks - Partition into 2 modes
+Binarise partition (1)
+Input degree partition
+Max of 2 partitions
+Operations - Network + Partition
+Save as WAr
+```
+Info on WAr:
+```
+==============================================================================
+Info on 2-Mode Network 10. Extracting N9 according to C31 [1-*] (48930)
+==============================================================================
+2-Mode Network.
+Number of vertices (n): 48930
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                 57035              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                930              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=22714, Cols=26216
+Density [2-Mode] = 0.00009578
+Average Degree = 2.33128960
+```
+The number of authors is **26216**.
+
+Top-20 authors are:
+```
+Highest values: 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1     25606                    123.0000   KULIKOV_A
+         2     25613                    103.0000   YAGUDINA_R
+         3     31536                     71.0000   VERTAKOV_Y
+         4     24658                     70.0000   POPOV_E
+         5     24814                     69.0000   VOLCHIK_V
+         6     24794                     67.0000   MAMEDOV_O
+         7     33786                     67.0000   FERRARIS_A
+         8     26366                     65.0000   AVXENTYE_M
+         9     31549                     64.0000   PLOTNIKO_V
+        10     26584                     62.0000   ILYIN_V
+        11     24770                     62.0000   VLASOV_M
+        12     29595                     59.0000   MEISSNER_D
+        13     25495                     59.0000   SHASTITK_A
+        14     25607                     56.0000   KRYSANOV_I
+        15     31025                     54.0000   IVANOV_E
+        16     28309                     53.0000   OMELYANO_V
+        17     26368                     52.0000   KOLBIN_A
+        18     27814                     51.0000   BALATSKY_E
+        19     23285                     51.0000   YAKOVLEV_A
+        20     25475                     46.0000   SHIROKOV_G
+--------------------------------------------------------
+Sum (all values):                     57035.0000
+```
