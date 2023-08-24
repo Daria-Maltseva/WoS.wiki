@@ -1,7 +1,5 @@
 # Data analysis 
 
-## Preprocessing
+[[Sociology Analysis|soc_analysis]]    
 
-## Main data analysis 
-[[Sociology|soc]]    
 [[All disciplines|all]]    
