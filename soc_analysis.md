@@ -383,7 +383,9 @@ the result is a table of
 - ordered collaborativeness
 Save them as vectors 
 Save the reordered network    
-Insert into Excel [Collaborativenness file here](https://github.com/Daria-Maltseva/WoS/blob/main/Collaborativenness.xlsx). 
+Insert into Excel 
+```
+[Collaborativenness file here](https://github.com/Daria-Maltseva/WoS/blob/main/Collaborativenness.xlsx). 
 
 
 
