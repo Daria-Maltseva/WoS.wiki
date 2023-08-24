@@ -119,7 +119,7 @@ Highest values:
 Sum (all values):                     12508.0000
 ```
 
-## Data preprocessing 
+## Shrinking network WA
 
 First, we should remove multiple lines. To check their nature, we removed multiple lines using SUM, and got the [subset of WA net](https://github.com/Daria-Maltseva/WoS/blob/main/WA_multiple%20lines.net) of 283 nodes (152 W and 131 A) with 157 lines. This is a kind of mistake, and we should remove multiple lines just to SINGLE LINES (saved as `WArn.net`). 
    
@@ -194,35 +194,143 @@ Number of multiple lines                  0              0
 Density [2-Mode] = 0.00022950
 Average Degree = 1.67859086
 ```
-We got 6824 authors. Network `WArns.net`
+We got 6824 authors. Network `WArns.net`. This network is to be used for further analysis. 
 
+## Subnetwork WA for 2010-2021 
+To compare our data with eLibrary, we will have to make a subnetwork of `WArns.net` for 2010-2021. We will use partition `Year.clu`. 
+2-Mode Network: Rows=7880, Cols=6824  
+`Year.clu` - File contains mistakes and can't be read. I cleaned it and created `YearC.clu`.     
+For 108614 of all works, we have 0 value for 1876 nodes. There are other "strange" dates, like 1005, 1196, etc.     
+We look at the years for hits (`DC.clu` = 1).     
+```
+Choose both partitions
+Extract SubPartition (2nd from 1st) 
+```
+Saved as `YearC_hits.clu` (we can look at the distributin in our general analysis). 
+```
+42. Extracting from C39 vertices determined by C40 [1] (7880)
+==============================================================================
+Dimension: 7880
+The lowest value:     0
+The highest value: 2022
 
+Frequency distribution of cluster values:
 
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0        25    0.3173        25    0.3173      7385
+      1992        65    0.8249        90    1.1421       168
+      1993       158    2.0051       248    3.1472       150
+      1994       147    1.8655       395    5.0127         1
+      1995       182    2.3096       577    7.3223         3
+      1996       174    2.2081       751    9.5305       687
+      1997       195    2.4746       946   12.0051       553
+      1998       193    2.4492      1139   14.4543       917
+      1999       215    2.7284      1354   17.1827      1130
+      2000       193    2.4492      1547   19.6320      1115
+      2001       183    2.3223      1730   21.9543      1518
+      2002       162    2.0558      1892   24.0102      1724
+      2003       185    2.3477      2077   26.3579      1706
+      2004       163    2.0685      2240   28.4264      1895
+      2005       142    1.8020      2382   30.2284      2256
+      2006       180    2.2843      2562   32.5127      2216
+      2007       182    2.3096      2744   34.8223      2405
+      2008       167    2.1193      2911   36.9416      2720
+      2009       217    2.7538      3128   39.6954      2867
+      2010       237    3.0076      3365   42.7030      3106
+      2011       241    3.0584      3606   45.7614      3104
+      2012       270    3.4264      3876   49.1878      3582
+      2013       277    3.5152      4153   52.7030      3587
+      2014       338    4.2893      4491   56.9924      4129
+      2015       366    4.6447      4857   61.6371      4467
+      2016       437    5.5457      5294   67.1827      4833
+      2017       407    5.1650      5701   72.3477      5270
+      2018       433    5.4949      6134   77.8426      5677
+      2019       779    9.8858      6913   87.7284      5818
+      2020       460    5.8376      7373   93.5660      6111
+      2021       460    5.8376      7833   99.4036      6836
+      2022        47    0.5964      7880  100.0000      7325
+ ----------------------------------------------------------------
+       Sum      7880  100.0000
+````
+Now let's take only 2010 - 2021: 
+```
+2-Mode Network: Rows=7880, Cols=6824 
+`YearC_hits.clu` = 7880 
+Create constant partition (6824)(1) 
+Fuse partitions (2023 as partition of A) 
+---
+  Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0        25    0.1700        25    0.1700 SHAMIEV_K(0):0095327X211062932
+      1992        65    0.4421        90    0.6121 SHEVYAKO_A(1992):3
+      1993       158    1.0745       248    1.6866 KON_I(1993)16:395
+      1994       147    0.9997       395    2.6863 ILYINSKY_I(1994)4:513
+...
+      2021       460    3.1284      7833   53.2712 BASOV_N(2021)9:376
+      2022        47    0.3196      7880   53.5909 KOZITSIN_I(2022)46:120
+      2023      6824   46.4091     14704  100.0000 #SERGEEVN_D
+ ----------------------------------------------------------------
+       Sum     14704  100.0000
+---
+Binarize partition [2010-2021, 2023)
+--- 
+50. Binarized C46 [2010-2021,2023] (14704)
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0      3175   21.5928      3175   21.5928 ILYINSKY_I(1994)4:513
+         1     11529   78.4072     14704  100.0000 YANITSKY_O(2011):3
+ ----------------------------------------------------------------
+       Sum     14704  100.0000
+---
+Operations -- Network + Partition 
+```
+We got the network `WArns_2010-2021.net`
+```
+Info on 2-Mode Network 17. WArns_2010-2021 (11529)
+==============================================================================
+2-Mode Network.
+Number of vertices (n): 11529
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                  7966              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
 
+2-Mode Network: Rows=4705, Cols=6824
+Density [2-Mode] = 0.00024811
+Average Degree = 1.38190650
+```
+Also saved the file `Year_hits_2010-2021.clu` of 4705 nodes. 
+```
+53. Year_hits_2010-2021 (4705)
+==============================================================================
+Dimension: 4705
+The lowest value:  2010
+The highest value: 2021
 
+Frequency distribution of cluster values:
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+      2010       237    5.0372       237    5.0372         3
+      2011       241    5.1222       478   10.1594         1
+      2012       270    5.7386       748   15.8980       479
+      2013       277    5.8874      1025   21.7853       484
+      2014       338    7.1838      1363   28.9692      1026
+      2015       366    7.7790      1729   36.7481      1364
+      2016       437    9.2880      2166   46.0361      1730
+      2017       407    8.6504      2573   54.6865      2167
+      2018       433    9.2030      3006   63.8895      2574
+      2019       779   16.5569      3785   80.4463      2715
+      2020       460    9.7768      4245   90.2232      3008
+      2021       460    9.7768      4705  100.0000      3733
+ ----------------------------------------------------------------
+       Sum      4705  100.0000
+```
 
 
 
