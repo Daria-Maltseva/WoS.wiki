@@ -140,7 +140,7 @@ The change should be:
 Some other strage names can also pop up in the results, and we will have to change them.     
 We make the changes using `shrink network` option.  
 ```
-Transpose network 
+Transpose network (as we transpose, we have to find the numbers of nodes again). 
 2-Mode Network: Rows=6828 (A), Cols=7880 (W)
 Create empty cluster
 Find the nodes numbers: 
