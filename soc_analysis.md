@@ -298,4 +298,92 @@ Frequency distribution of cluster values:
 Saved the groups of at least 3 authors having at least 3 works written together: `Co_cut_3pub_3au.net`. The brief picture is: 
 <img width="913" alt="image" src="https://github.com/Daria-Maltseva/WoS/assets/40298662/c8f8065f-c209-4e3d-9e21-5e7ff246218c">
 
+### Cn -- 2nd network of collaboration 
+In this network, we can measure the level of collaborativenness for top-authors according to the number of works. 
+
+[Pajek's macros for analysis of bibliographic networks](https://github.com/bavla/biblio/wiki/macros)
+
+`WArns.net:`     
+The network is normalized -- use macro norm2.mcr, the number of nodes in mode 1 (7880)
+-- Transposed Network WArns as 1st netw 
+-- Normalized Network N as 2nd netw (by norm2.mcr) 
+-- Networks - Multiply Networks -> 
+-- Remove loops, 
+`Cn.net`
+
+**Total contribution** (in sense of fractional approach): 
+move the diagonal of Cn to a vector (get loops)
+```
+9. Loops from N33 (6824)
+==============================================================================
+Dimension: 6824
+The lowest value:                         0.0476
+The highest value:                       49.0833
+
+Highest values: 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1      2824                     49.0833   TROTSUK_I
+         2        80                     36.9682   TOSHCHEN_Z
+         3       983                     35.5000   KRAVCHEN_S
+         4         4                     35.0000   #YANITSKI_O
+         5         2                     31.5833   #RADAEV_V
+         6        18                     26.2789   LAPIN_N
+         7      1186                     25.2798   ROMANOVS_N
+         8       299                     24.1667   ZBOROVSK_G
+         9       680                     23.4762   GORSHKOV_M
+        10      1409                     22.3333   BARSUKOV_S
+--------------------------------------------------------
+Sum (all values):                      7880.0000
+```
+
+**Self-sufficiency** = total contribution / indegree (author`s N of works). 
+```
+select the WA_clean 
+-- Network/Create Vector/Centrality/Degree/Input
+-- Network/2-Mode Network/Partition into 2 Modes
+select the 2-Mode partition
+-- Operations /Vector+Partition/Extract SubVector [2]
+-- File/Vector/Change Label [author's total N of works]
+select the Total contribution vector as First
+select the author's total N of works vector as Second
+-- Vectors/Divide (First/Second)
+-- File/Vector/Change Label [self-sufficiency]
+
+**collaborativeness** = 1 - self-sufficiency
+select the Collaboration Cn network
+-- Vector/Create Constant Vector [OK]     
+   Constant [1.0000] vector (37790) - 1.0000   
+select the self-sufficiency vector as Second
+-- Vectors/Subtract (First-Second) (1 - self-suff. = collaborativeness]
+-- File/Vector/Change Label [collaborativeness]
+
+**Ordering**
+Order by Total contribution:
+-- select the Total contribution vector
+-- Vector/Make Permutation - те, у кого больше, оказались с самыми высокими значениями permutation, поэтому: 
+-- Permutation/Mirror Permutation - сделали их на первых местах 1-2-3... 
+-- Operations/Network+Permutation/Reorder Network - по этому permutation изменили порядок сети 
+-- File/Network/Change Label: Reordered Collaboration 2 [Cn]]
+-- Operations/Vector+Permutation/Reorder Vector - изменили порядок вектора total contribution 
+-- File/Vector/Change Label [Ordered self|total-contribution]
+...
+select the author's total N of works
+Operations/Vector+Permutation/Reorder Vector - то же самое с вектором  author's total N of works 
+File/Vector/Change Label [Ordered author's total N of works]
+...
+select the collaborativeness vector 
+Operations/Vector+Permutation/Reorder Vector
+File/Vector/Change Label [Ordered collaborativness]
+...
+the result is a table of 
+- ordered self contribution 
+- ordered total N of works 
+- ordered collaborativeness
+Save them as vectors 
+Save the reordered network    
+Insert into Excel [Collaborativenness file here](https://github.com/Daria-Maltseva/WoS/blob/main/Collaborativenness.xlsx). 
+
+
 
