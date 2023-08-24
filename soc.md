@@ -1,4 +1,5 @@
 # Sociology data preprocessing 
+`Data are available here: ANR-Lab General\Projects\WoS Russian Science\WoS Russia\Subsets\Preprocessing for Pajek\Sociology`
 ## For Pajek 
 We used the program WoS2Pajek. The description of how to use it is available [here](https://docs.google.com/document/d/1ELk9X03MGDjoqClULSO2FyCwxhY8guE7rF4zHWskE0Y/edit?usp=sharing). However, this time it didn't work well, and I had to check again all the settings, and didn't find the problem. The problem was solved when I opened Compiled Python File (black) instead of Python file (no console) (white). The trace of the data processing was shown in console file. I used the files with "WOS" extension (manually changed and saved file's name using "").   
 
@@ -117,3 +118,70 @@ Highest values:
 --------------------------------------------------------
 Sum (all values):                     12508.0000
 ```
+
+## Data preprocessing 
+As some same authors can be split into several labels, at first we look at the [distribution of authors with the largest number of works](https://github.com/Daria-Maltseva/WoS/blob/main/Top%20authors%20by%20degree.xlsx) and visually inspect if we see anything. We looked at the top-200 authors (with at least 7 publications) and found the following cases:     
+`7896	-- YANITSKI_O`    
+`8489	-- YANITSKY_O`     
+`and `     
+`10376	-- PODVOISK_D`     
+`10855	-- PODVOYSK_D`     
+These cases should be shrunk into 2 nodes (YANITSKY_O and PODVOYSK_D).     
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
