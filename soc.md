@@ -195,7 +195,13 @@ Density [2-Mode] = 0.00022950
 Average Degree = 1.67859086
 ```
 We got 6824 authors. Network `WArns.net`. This network is to be used for further analysis.       
-I will check and change the names of the authors manually (as Pajek can choose not the canonical one).         
+I will check and change the names of the authors manually (as Pajek can choose not the canonical one).   
+```
+  7881 "#SERGEEVN_D"   -->> DOBRYAKO_M                         
+  7882 "#RADAEV_V"                             
+  7883 "#PODVOISK_D"                          
+  7884 "#YANITSKI_O"      
+```
 
 ## Subnetwork WA for 2010-2021 
 To compare our data with eLibrary, we will have to make a subnetwork of `WArns.net` for 2010-2021. We will use partition `Year.clu`. 
@@ -332,29 +338,3 @@ Frequency distribution of cluster values:
  ----------------------------------------------------------------
        Sum      4705  100.0000
 ```
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
