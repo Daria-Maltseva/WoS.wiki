@@ -423,3 +423,78 @@ Average Degree = 2.23036342
 ```
 Let's try to make some analysis! 
 
+**Islands **
+[5, 200] = 249 islands. 64% don't make up any clusters.    
+```
+68. Canonized [Decreasing frequencies] C67 (6824)
+==============================================================================
+Dimension: 6824
+The lowest value:    0
+The highest value: 249
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0      4348   63.7163      4348   63.7163 #YANITSKI_O
+         1       127    1.8611      4475   65.5774 #PODVOISK_D
+         2       123    1.8025      4598   67.3798 BORONOEV_A
+         3       111    1.6266      4709   69.0064 YAKOVENK_V
+         4        41    0.6008      4750   69.6073 LAPIN_N
+         5        32    0.4689      4782   70.0762 SOKOLOV_V
+         6        30    0.4396      4812   70.5158 #DOBRYAKO_M
+         7        28    0.4103      4840   70.9261 SOROKIN_P
+         8        27    0.3957      4867   71.3218 MERENKOV_A
+         9        27    0.3957      4894   71.7175 EL'MEEV_V
+        10        25    0.3664      4919   72.0838 POKROVSK_N
+        11        24    0.3517      4943   72.4355 MEDVEDEV_I
+        12        23    0.3370      4966   72.7726 BELOV_V
+        13        23    0.3370      4989   73.1096 INGLEHAR_R
+        14        22    0.3224      5011   73.4320 ROMANOV_P
+        15        19    0.2784      5030   73.7104 PONEDELK_A
+        16        19    0.2784      5049   73.9889 ROMANENK_L
+        17        19    0.2784      5068   74.2673 VORONIN_G
+        18        18    0.2638      5086   74.5311 SHAPOVAL_V
+        19        18    0.2638      5104   74.7948 SMIRNOV_V
+        20        18    0.2638      5122   75.0586 SAMSSONO_V
+```
+Save to make a picture with distribution - `Ct'_islands.clu`.       
+ 
+1 -- The largest island - 127 nodes: 
+![image](https://github.com/Daria-Maltseva/WoS/assets/40298662/96a89849-4cb7-4a65-aed8-caad5508a4d0)       
+2 -- 123 nodes      
+![image](https://github.com/Daria-Maltseva/WoS/assets/40298662/0c5d346a-31c6-43bf-b4ce-ddfd6d0f3f8d)
+3 -- 111 nodes: 
+![image](https://github.com/Daria-Maltseva/WoS/assets/40298662/75c2fe30-20d3-49cf-87d9-37f11c1fe85b)      
+Should be some Chechen scientists?    
+4 -- 41 nodes: 
+![image](https://github.com/Daria-Maltseva/WoS/assets/40298662/65d2d3b1-f421-42a4-9458-9cbec30e62ae)
+5 and 6: 
+
+**Weak components:** 
+Main component consists of 985 nodes (14%).  
+```
+75. Canonized [Decreasing frequencies] C74 (6824)
+==============================================================================
+Dimension: 6824
+The lowest value:     0
+The highest value: 1008
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0      2021   29.6161      2021   29.6161 #YANITSKI_O
+         1       985   14.4343      3006   44.0504 #PODVOISK_D
+         2       111    1.6266      3117   45.6770 YAKOVENK_V
+         3        30    0.4396      3147   46.1166 #DOBRYAKO_M
+         4        28    0.4103      3175   46.5270 SOROKIN_P
+         5        27    0.3957      3202   46.9226 MERENKOV_A
+         6        27    0.3957      3229   47.3183 EL'MEEV_V
+         7        23    0.3370      3252   47.6553 BELOV_V
+         8        23    0.3370      3275   47.9924 INGLEHAR_R
+         9        22    0.3224      3297   48.3148 ROMANOV_P
+        10        19    0.2784      3316   48.5932 PONEDELK_A
+        11        19    0.2784      3335   48.8716 VORONIN_G
+```
+`Ct'_components.clu`
