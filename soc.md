@@ -120,16 +120,81 @@ Sum (all values):                     12508.0000
 ```
 
 ## Data preprocessing 
+
+First, we should remove multiple lines. To check their nature, we removed multiple lines using SUM, and got the [subset of WA net](https://github.com/Daria-Maltseva/WoS/blob/main/WA_multiple%20lines.net) of 283 nodes (152 W and 131 A) with 157 lines. This is a kind of mistake, and we should remove multiple lines just to SINGLE LINES (saved as `WArn.net`). 
+   
 As some same authors can be split into several labels, at first we look at the [distribution of authors with the largest number of works](https://github.com/Daria-Maltseva/WoS/blob/main/Top%20authors%20by%20degree.xlsx) and visually inspect if we see anything. We looked at the top-200 authors (with at least 7 publications) and found the following cases:     
 `7896	-- YANITSKI_O`    
 `8489	-- YANITSKY_O`     
 `and `     
 `10376	-- PODVOISK_D`     
 `10855	-- PODVOYSK_D`     
-These cases should be shrunk into 2 nodes (YANITSKY_O and PODVOYSK_D).     
+These cases should be shrunk into 2 nodes (YANITSKY_O and PODVOYSK_D). 
+We also notices strange names: 
+`VALEREVI_R` (which should be for "Radaev" Valerevich, Radaev Vadim) -- 10262       
+`SERGEEVN_D` (connected to Radaev above) -- 10263     
+In the `clean.WoS` file we found that the last name goes for Sergeevna, DM -- Sergeevna, Dobryakova Mariya. This name should be Dobryako_M in the current file of Pajek. We are right --  DOBRYAKO_M (10283). 
+The change should be:     
+`10262  - RADAEV_V (8478)`
+`10263 - DOBRYAKO_M (10283). `
+Some other strage names can also pop up in the results, and we will have to change them.     
+We make the changes using `shrink network` option.  
+```
+Transpose network 
+2-Mode Network: Rows=6828 (A), Cols=7880 (W)
+Create empty cluster
+Find the nodes numbers: 
+`16	-- YANITSKI_O`    
+`609	-- YANITSKY_O`     
+Open - Add vertices 
+Cluster - Make partition [dimension - number of authors -- 6828]
+Partition --  Binarize partition [1-*]: 
 
+ Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0      6826   99.9707      6826   99.9707         1
+         1         2    0.0293      6828  100.0000        16
+ ----------------------------------------------------------------
+       Sum      6828  100.0000
 
+Create Constant partition (7880) 
+Choose partition from Cluster - as 1st
+Choose Constant - as 2nd
+Fuse partitions
+Binarize partition (1)
+Shrinking
+... 
+repeat with all authors    
+`2495	-- PODVOISK_D`     
+`2974	-- PODVOYSK_D` 
+-- 
+`599  -- RADAEV_V`
+`2382 -- VALEREVI_R`
+--
+`2402 - DOBRYAKO_M`
+`2382 - SERGEEVN_D`
+... 
+Transpose network
+Save network: 
+ 
+Info on 2-Mode Network 15. Transpose of N14 [2-Mode] (14704)
+==============================================================================
+2-Mode Network.
+Number of vertices (n): 14704
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                 12341              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
 
+2-Mode Network: Rows=7880, Cols=6824
+Density [2-Mode] = 0.00022950
+Average Degree = 1.67859086
+```
+We got 6824 authors. 
 
 
 
