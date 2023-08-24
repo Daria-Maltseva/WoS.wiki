@@ -387,5 +387,39 @@ Insert into Excel
 ```
 [Collaborativenness file here](https://github.com/Daria-Maltseva/WoS/blob/main/Collaborativenness.xlsx). 
 
+### Ct' collaboration network 
+Strict collaboration (Newman). 
 
+`WArns.net`
+```
+-- Play macro2.mcr (used for network Cn)
+-- macro2p.mcr
+-- Normalized netw N - Transpose - > Transposed norm netw N - as 1st network 
+-- Normalized 2-mode netw N' - as 2nd network    
+Multiply      
+```
+Remove loops    
+Arcs -> Edges - Bidirectional only - SUM values
+Получаем сеть `Ct'.net`
+```
+40. Ct' (6824)
+==============================================================================
+Number of vertices (n): 6824
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0           1201
+Number of lines with value#1              0           6409
+----------------------------------------------------------
+Total number of lines                     0           7610
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density1 [loops allowed]    = 0.00032684
+Density2 [no loops allowed] = 0.00032689
+Average Degree = 2.23036342
+```
+Let's try to make some analysis! 
 
