@@ -194,7 +194,8 @@ Number of multiple lines                  0              0
 Density [2-Mode] = 0.00022950
 Average Degree = 1.67859086
 ```
-We got 6824 authors. Network `WArns.net`. This network is to be used for further analysis. 
+We got 6824 authors. Network `WArns.net`. This network is to be used for further analysis.       
+I will check and change the names of the authors manually (as Pajek can choose not the canonical one).         
 
 ## Subnetwork WA for 2010-2021 
 To compare our data with eLibrary, we will have to make a subnetwork of `WArns.net` for 2010-2021. We will use partition `Year.clu`. 
