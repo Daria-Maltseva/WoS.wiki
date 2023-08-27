@@ -1,4 +1,4 @@
-# Sociology data reduced -- preprocessing
+# Sociology data reduced - preprocessing
 For the comparison with the data from eLibrary RISC, I needed the "mirror" database from WoS CC. We reduced the subset by removing all works which don't have the type "article" from the `clean.WoS` file obtained at the previous step (by Daria Osokina using Python code). From previously obtained 7880 works, we got 6 274 records.       
 Data are available here: `ANR-Lab General\Projects\WoS Russian Science\WoS Russia\Subsets\Preprocessing for Pajek\Sociology - Reduced`. 
 
