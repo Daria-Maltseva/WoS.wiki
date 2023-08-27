@@ -131,6 +131,23 @@ Average Degree = 9.00687088
 ```
 
 ## Reduced networks by Year 
-To compare our data with eLibrary, we will have to make subnetworks for 2010-2021.     
+To compare our data with eLibrary, we will have to make subnetworks for 2010-2021.   
+Year.clu - File might contains mistakes and can't be read. I might clean it and created YearC.clu.     
+
+We look at the years for hits (DC.clu = 1).     
+```
+Choose both partitions
+Extract SubPartition (2nd from 1st) 
+```
+Now let's take only 2010 - 2021:
+```
+2-Mode Network: Rows=7880, Cols=6824 
+`YearC_hits.clu` = 7880 
+Create constant partition (6824)(1) 
+Fuse partitions (2023 as partition of A) 
+Binarize partition [2010-2021, 2023)
+We got the network WArns_2010-2021.net
+Also saved the file Year_hits_2010-2021.clu of 4705 nodes.
+```
 
 ## Shrink Authors   
