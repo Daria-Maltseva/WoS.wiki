@@ -311,6 +311,7 @@ Number of multiple lines                  0              0
 Density [2-Mode] = 0.00024811
 Average Degree = 1.38190650
 ```
+! We also needed to reduce the number of authors is here. I'm not doing it here, as I have another dataset consisted of articles, with which I work. 
 Also saved the file `Year_hits_2010-2021.clu` of 4705 nodes. 
 ```
 53. Year_hits_2010-2021 (4705)
