@@ -293,7 +293,7 @@ Average Degree = 9.17799981
 ```
 
 ### Years clustering for 2010 - 2021 
-Also saved the file Year_hits_2010-2021.clu of 4705 nodes.
+Also saved the file Year_hits_2010-2021.clu of 3559 nodes.
 
 ## Shrink Authors in WAry
 
