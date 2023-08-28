@@ -1,4 +1,4 @@
 [[Sociology|soc]]       
-[[Sociology reduced|socR]]      
+* [[Sociology reduced|socR]]      
 [[Political science|pol]]         
 [[Economics|econ]]        
