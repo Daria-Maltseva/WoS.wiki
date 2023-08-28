@@ -132,22 +132,231 @@ Average Degree = 9.00687088
 
 ## Reduced networks by Year 
 To compare our data with eLibrary, we will have to make subnetworks for 2010-2021.   
-Year.clu - File might contains mistakes and can't be read. I might clean it and created YearC.clu.     
+`Year.clu` - File contains mistakes and can't be read. I cleaned it and created `YearC.clu`.     
 
 We look at the years for hits (DC.clu = 1).     
 ```
 Choose both partitions
+Year as 2nd 
+DC as 1st 
 Extract SubPartition (2nd from 1st) 
 ```
-Now let's take only 2010 - 2021:
+Info on hits by years: 
 ```
-2-Mode Network: Rows=7880, Cols=6824 
-`YearC_hits.clu` = 7880 
-Create constant partition (6824)(1) 
-Fuse partitions (2023 as partition of A) 
-Binarize partition [2010-2021, 2023)
-We got the network WArns_2010-2021.net
-Also saved the file Year_hits_2010-2021.clu of 4705 nodes.
+25. Extracting from C23 vertices determined by C24 [1] (6274)
+==============================================================================
+Dimension: 6274
+The lowest value:     0
+The highest value: 2022
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0        23    0.3666        23    0.3666      6221
+      1992        33    0.5260        56    0.8926       186
+      1993       127    2.0242       183    2.9168       138
+      1994       135    2.1517       318    5.0685         1
+      1995       153    2.4386       471    7.5072         3
+      1996       148    2.3589       619    9.8661       564
+      1997       157    2.5024       776   12.3685       444
+      1998       145    2.3111       921   14.6796       746
+      1999       181    2.8849      1102   17.5646       906
+      2000       180    2.8690      1282   20.4335       891
+      2001       169    2.6937      1451   23.1272      1249
+      2002       148    2.3589      1599   25.4861      1434
+      2003       165    2.6299      1764   28.1160      1422
+      2004       154    2.4546      1918   30.5706      1734
+      2005       122    1.9445      2040   32.5151      1967
+      2006       167    2.6618      2207   35.1769      1889
+      2007       157    2.5024      2364   37.6793      2054
+      2008       125    1.9923      2489   39.6717      2320
+      2009       184    2.9327      2673   42.6044      2429
+      2010       205    3.2675      2878   45.8719      2618
+      2011       220    3.5065      3098   49.3784      2616
+      2012       222    3.5384      3320   52.9168      3043
+      2013       237    3.7775      3557   56.6943      3045
+      2014       255    4.0644      3812   60.7587      3502
+      2015       304    4.8454      4116   65.6041      3756
+      2016       326    5.1960      4442   70.8001      4061
+      2017       337    5.3714      4779   76.1715      4387
+      2018       359    5.7220      5138   81.8935      4724
+      2019       370    5.8974      5508   87.7909      4851
+      2020       359    5.7220      5867   93.5129      5082
+      2021       365    5.8177      6232   99.3306      5404
+      2022        42    0.6694      6274  100.0000      5793
+ ----------------------------------------------------------------
+       Sum      6274  100.0000
 ```
 
-## Shrink Authors   
+### WAr for 2010 - 2021 
+
+Now let's take only 2010 - 2021 for WA network:     
+```
+2-Mode Network: Rows=6274, Cols=5131
+`YearC_hits.clu` = 6274
+Create constant partition (5131)(1) 
+Fuse partitions (2023 as partition of Authors) 
+Binarize partition [2010-2021, 2023)
+Extract subnetwork 
+Network - 2-mode networks - Partition into 2 modes
+Binarise partition (1) - as 1st 
+Input degree partition - as 2nd 
+Max of 2 partitions
+Operations - Network + Partition - Extract [1-*] 
+```
+Save as `WAry.net`   
+```
+Info on 2-Mode Network 13. WAry (6800)
+==============================================================================
+2-Mode Network.
+Number of vertices (n): 6800
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                  5741              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                 67              0
+----------------------------------------------------------
+2-Mode Network: Rows=3559, Cols=3241
+Density [2-Mode] = 0.00049771
+Average Degree = 1.68852941
+```
+
+### WJr for 2010 - 2021 
+Let's do the same for the journals, as for the authors. 
+```
+2-Mode Network: Rows=6274, Cols=130
+`YearC_hits.clu` = 6274
+Create constant partition (130)(1) 
+Fuse partitions (2023 as partition of Journals) 
+Binarize partition [2010-2021, 2023)
+Extract subnetwork 
+Network - 2-mode networks - Partition into 2 modes
+Binarise partition (1) - as 1st 
+Input degree partition - as 2nd 
+Max of 2 partitions
+Operations - Network + Partition - Extract [1-*] 
+```
+Save as `WJry.net`   
+```
+Info on 2-Mode Network 15. WJry (3668)
+==============================================================================
+2-Mode Network.
+Number of vertices (n): 3668
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                  3620              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                 26              0
+----------------------------------------------------------
+2-Mode Network: Rows=3559, Cols=109
+Density [2-Mode] = 0.00933156
+Average Degree = 1.97382770
+```
+
+### WKr for 2010-2021 
+```
+2-Mode Network: Rows=6274, Cols=7698
+`YearC_hits.clu` = 6274
+Create constant partition (7698)(1) 
+Fuse partitions (2023 as partition of Keywords) 
+Binarize partition [2010-2021, 2023)
+Extract subnetwork 
+Network - 2-mode networks - Partition into 2 modes
+Binarise partition (1) - as 1st 
+Input degree partition - as 2nd 
+Max of 2 partitions
+Operations - Network + Partition - Extract [1-*] 
+```
+Save as `WJry.net`   
+```
+Info on 2-Mode Network 17. WKry (10309)
+==============================================================================
+2-Mode Network.
+Number of vertices (n): 10309
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                 47308              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=3559, Cols=6750
+Density [2-Mode] = 0.00196926
+Average Degree = 9.17799981
+```
+
+### Years clustering for 2010 - 2021 
+Also saved the file Year_hits_2010-2021.clu of 4705 nodes.
+
+## Shrink Authors in WAry
+
+We have to remove merge some names of the authors, which we identified before as problematic: 
+* `YANITSKI_O` and `YANITSKY_O` 
+* `PODVOISK_D` and `PODVOYSK_D` 
+* `RADAEV_V` and `VALEREVI_R` (didn't find) 
+* `DOBRYAKO_M` and `SERGEEVN_D`(didn't find) 
+* `TROTSUK_I` and `TOTSUK_I`
+* `TOSHCHEN_Z` and `TOSCHENK_Z`(didn't find) 
+
+The process is the following:    
+```
+Network WAry.net: 
+Transpose network
+2-Mode Network: Rows=3241, Cols=3559
+Create empty cluster (3241) 
+Find the numbers of nodes for the needed pairs of authors: 
+`YANITSKI_O` - 5 
+`YANITSKY_O` - 114
+Open cluster - Add vertices 
+Cluster - Make partition [dimension - number of authors -- 3241]
+Partition --  Binarize partition [1-*]: 
+Create Constant partition (3559) 
+Choose partition from Cluster Binarized - as 1st
+Choose Constant - as 2nd
+Fuse partitions
+Binarize partition (1)
+Shrinking
+...
+Repeat for: 
+`PODVOISK_D` - 578
+`PODVOYSK_D` - 719 
+... Cluster - Make partition [dimension - number of authors -- 3240]
+
+`TROTSUK_I` - 670 
+`TOTSUK_I`- 1694
+... Cluster - Make partition [dimension - number of authors -- 3240]
+...
+
+Transpose network
+```
+Save network: WArys.net. Info on it: 
+```
+==============================================================================
+Info on 2-Mode Network 22. WArys (6797)
+==============================================================================
+2-Mode Network.
+Number of vertices (n): 6797
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1           5737              0
+Number of lines with value#1              2              0
+----------------------------------------------------------
+Total number of lines                  5739              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                 65              0
+----------------------------------------------------------
+2-Mode Network: Rows=3559, Cols=3238
+Density [2-Mode] = 0.00049800
+Average Degree = 1.68868619
+```
+
+In these network, there are **multiple lines**. We should check and remove them at the phase of the analysis. 
