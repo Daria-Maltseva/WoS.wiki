@@ -359,4 +359,5 @@ Density [2-Mode] = 0.00049800
 Average Degree = 1.68868619
 ```
 
-In these network, there are **multiple lines**. We should check and remove them. We made it for `WJry.net` --> `WJry+.net` and `WArys.net` --> `WJrys+.net` (for WKry.net everything was OK).    
+In these network, there are **multiple lines**. We should check and remove them.      
+We made it for `WJry.net` --> `WJry+.net` and `WArys.net` --> `WJrys+.net` (for `WKry.net` everything was OK).    
