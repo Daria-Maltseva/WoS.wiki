@@ -498,3 +498,5 @@ Frequency distribution of cluster values:
         11        19    0.2784      3335   48.8716 VORONIN_G
 ```
 `Ct'_components.clu`
+
+Analysis in Pajek is saved as the file `Анализ массива WoS за все годы_Социология.paj`
