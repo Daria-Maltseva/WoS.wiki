@@ -251,6 +251,24 @@ Frequency distribution of cluster values:
 ````
 saved as `WKry_indegree.clu`
 
+Partition for only 2nd mode (keywords): 
+```
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         1      3409   50.5037      3409   50.5037        25
+         2       966   14.3111      4375   64.8148        77
+         3       504    7.4667      4879   72.2815        19
+         4       321    4.7556      5200   77.0370        49
+         5       193    2.8593      5393   79.8963        11
+         6       156    2.3111      5549   82.2074        62
+         7       142    2.1037      5691   84.3111        21
+         8       102    1.5111      5793   85.8222        28
+         9        86    1.2741      5879   87.0963       102
+        10        79    1.1704      5958   88.2667         9
+```
+
 Visualization: 
 ```
 d <- read.csv("eLib_WK_indegree.clu",header=FALSE,skip=1)$V1
