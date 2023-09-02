@@ -220,6 +220,35 @@ Highest values:
 Sum (all values):                     47308.0000
 ```
 Partition: frequency of keyword usage in works   
+```
+94. Input Degree Partition of N17 (10309)
+==============================================================================
+Dimension: 10309
+The lowest value:     0
+The highest value: 1119
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0      3559   34.5232      3559   34.5232 YANITSKY_O(2011):3
+         1      3409   33.0682      6968   67.5914 markov
+         2       966    9.3705      7934   76.9619 kind
+         3       504    4.8889      8438   81.8508 probability
+         4       321    3.1138      8759   84.9646 light
+         5       193    1.8722      8952   86.8367 circulation
+         6       156    1.5132      9108   88.3500 come
+...
+       261         1    0.0097     10302   99.9321 theory
+       279         1    0.0097     10303   99.9418 analysis
+       322         1    0.0097     10304   99.9515 sociological
+       353         1    0.0097     10305   99.9612 society
+       547         2    0.0194     10307   99.9806 russia
+       649         1    0.0097     10308   99.9903 russian
+      1119         1    0.0097     10309  100.0000 social
+ ----------------------------------------------------------------
+       Sum     10309  100.0000
+````
 saved as `WKry_indegree.clu`
 
 **Outdegree**
