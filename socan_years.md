@@ -280,4 +280,11 @@ Frequency distribution of cluster values:
 ## Works and journals
 
 # Network analysis
+## WA network Indegree
+```
+   1    2    3    4    5    6    7    8    9   10   11   12   13   14   15   16   17   18   20 
+2274  490  207   78   64   34   26   19    9    9    4    4    5    3    1    1    2    4    1 
+  28   29   45 
+   1    1    1 
+```
 
