@@ -251,6 +251,43 @@ Frequency distribution of cluster values:
 ````
 saved as `WKry_indegree.clu`
 
+Visualization: 
+```
+d <- read.csv("eLib_WK_indegree.clu",header=FALSE,skip=1)$V1
+t <- table(d)
+t
+x <- as.numeric(names(t))
+
+plot(x,t,log="xy",pch=16,col='red', cex=0.9,xlab='Частота использования',ylab='Кол-во ключевых слов', main="WK indegree - Log", axes = FALSE)
+
+axis(1)
+yt <- c(0, 500, 1000, 3000); yl <- c("0","500", "1000", "3000")
+axis(side=1, at=yt, labels=yl)
+
+yl2 <- c("0", "1", "2", "3", "4", "5", "10", "50", "100", "300","500", "3500","70000")
+axis(2, at = yl2)
+
+d1 <- read.csv("WKry_indegree.clu",header=FALSE,skip=1)$V1
+t1 <- table(d1)
+t1
+x1 <- as.numeric(names(t1))
+points(x1,t1,log="xy", cex=0.9,pch=16, col='blue')
+
+legend("topright", 
+       legend = c("eLibrary", "WoS"), 
+       col = c('red', 'blue'), 
+       pch = c(16,16), 
+       bty = "n", 
+       pt.cex = 2, 
+       cex = 0.9, 
+       text.col = "black", 
+       horiz = F , 
+       #inset = c(0.1, 0.1)
+)
+```
+![image](https://github.com/Daria-Maltseva/WoS/assets/40298662/8ecbcf27-d4e2-4f71-99bd-947c7f785836)
+
+
 **Outdegree**
 Partition -- how many keywords in works: 
 ```
