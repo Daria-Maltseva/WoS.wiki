@@ -219,7 +219,7 @@ Highest values:
 --------------------------------------------------------
 Sum (all values):                     47308.0000
 ```
-Partition: n of keywords in works   
+Partition: frequency of keyword usage in works   
 saved as `WKry_indegree.clu`
 
 **Outdegree**
