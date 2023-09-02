@@ -288,3 +288,93 @@ Frequency distribution of cluster values:
    1    1    1 
 ```
 
+## Collaboration 
+Network Co - loops removed, arcs to edges: 
+```
+==============================================================================
+44. Co netw_simpl (3238)
+==============================================================================
+Number of vertices (n): 3238
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0           2760
+Number of lines with value#1              0            267
+----------------------------------------------------------
+Total number of lines                     0           3027
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density1 [loops allowed]    = 0.00057742
+Density2 [no loops allowed] = 0.00057759
+Average Degree = 1.86967264
+```
+
+Indegree partition: 
+```
+93. Input Degree Partition of N44 (3238)
+==============================================================================
+Dimension: 3238
+The lowest value:   0
+The highest value: 25
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0       903   27.8876       903   27.8876 #YANITSKI_O
+         1       874   26.9920      1777   54.8796 ILYINSKY_I
+         2       600   18.5300      2377   73.4095 DAVYDOV_S
+         3       402   12.4151      2779   85.8246 #PODVOISK_D
+         4       199    6.1458      2978   91.9704 OSIPOV_V
+         5        76    2.3471      3054   94.3175 POPOV_V
+         6        73    2.2545      3127   96.5720 INGLEHAR_R
+         7        38    1.1736      3165   97.7455 SOROKIN_P
+         8        17    0.5250      3182   98.2705 EFENDIEV_A
+         9         9    0.2779      3191   98.5485 GOLENKOV_Z
+        10         4    0.1235      3195   98.6720 FILONENK_V
+        11         4    0.1235      3199   98.7956 NARBUT_N
+        12         3    0.0926      3202   98.8882 TITARENK_L
+        13         5    0.1544      3207   99.0426 CHERNYSH_M
+        14        19    0.5868      3226   99.6294 DROBIZHE_L
+        15         1    0.0309      3227   99.6603 SIMONOVA_O
+        16         2    0.0618      3229   99.7221 VANDEVIJ_F
+        17         1    0.0309      3230   99.7529 #TROTSUK_I
+        18         1    0.0309      3231   99.7838 GASPARIS_A
+        19         2    0.0618      3233   99.8456 PUZANOVA_Z
+        20         3    0.0926      3236   99.9382 TOSHCHEN_Z
+        21         1    0.0309      3237   99.9691 SHCHERBI_V
+        25         1    0.0309      3238  100.0000 POKROVSK_N
+ ----------------------------------------------------------------
+       Sum      3238  100.0000
+```
+Degree partition is saved as `Co_degree.clu` to make distribution. 
+
+
+Indegree vector, top-10: 
+```
+8. Input Degree of N44 (3238)
+==============================================================================
+Dimension: 3238
+The lowest value:                         0.0000
+The highest value:                       25.0000
+
+Highest values: 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1        22                     25.0000   POKROVSK_N
+         2       102                     21.0000   SHCHERBI_V
+         3       222                     20.0000   ROMANOVS_N
+         4        24                     20.0000   TOSHCHEN_Z
+         5       313                     20.0000   GOFMAN_A
+         6       401                     19.0000   PUZANOVA_Z
+         7       607                     19.0000   KOROTAYE_A
+         8        82                     18.0000   GASPARIS_A
+         9         1                     17.0000   #TROTSUK_I
+        10       640                     16.0000   TIKHONOV_A
+--------------------------------------------------------
+Sum (all values):                      6054.0000
+```
